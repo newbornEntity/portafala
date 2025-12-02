@@ -1,0 +1,12 @@
+/* App specific styles */
+.App {
+  position: relative;
+  z-index: 1;
+  pointer-events: none;
+  /* Let clicks pass through to background */
+}
+
+.App>* {
+  pointer-events: auto;
+  /* Re-enable clicks for direct children (Navbar, Sections) */
+}
